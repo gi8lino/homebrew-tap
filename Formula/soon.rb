@@ -1,10 +1,10 @@
 class Soon < Formula
   desc "Minimal macOS app launcher for scheduled reminders"
   homepage "https://github.com/gi8lino/soon"
-  url "https://github.com/gi8lino/soon/releases/download/v0.2.10/Soon-0.2.10.zip"
-  sha256 "ad6c79221bd1b7644a357f347d94565cc90c9a0c43648d6291f833289033d8c6"
+  url "https://github.com/gi8lino/soon/releases/download/v0.2.12/Soon-0.2.12.zip"
+  sha256 "ac56041a48024fa9be680b088d874c41c6aa6d0b439ec23494239046a705b54d"
   license "Apache-2.0"
-  version "0.2.10"
+  version "0.2.12"
 
   depends_on macos: :sonoma
 
